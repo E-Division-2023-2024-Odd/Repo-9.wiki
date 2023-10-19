@@ -50,9 +50,25 @@ td
 </head>
 
 <body link="#0563C1" vlink="#954F72">
+<html>
+<body>
+<!--StartFragment--><p align="center" id="yui_3_17_2_1_1697683810417_23" style="box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem; color: rgb(33, 37, 41); font-family: Muli, sans-serif; font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Table 1 Information Collected by various sources</p><div align="center" style="box-sizing: border-box; color: rgb(33, 37, 41); font-family: Muli, sans-serif; font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
 
-## [1.1 Question and answer](https://github.com/MadhuAsundi7/Engineering-Exploration/wiki/1.-Problem-Definition#11-question-and-answer)
+Sl. No. | Components or Parts used | Mechanism/working Principle Identified | Links
+-- | -- | -- | -- |
+-- |Electronics Mechanical |
+1 |   |   |  
+2 |   |   |  
+3 |   |   |  
+4 |   |   |  
 
+</div><!--EndFragment-->
+</body>
+</html>
+
+
+
+##  [1.1 Question and answer]
 Sl No. | Questions | Answers | Obejective | Constraints | Functions
 -- | -- | -- | -- | -- | --
 1 | Should it be automatic or semi-automatic? | It should be semi-automatic. |   |   | YES
@@ -79,60 +95,3 @@ Sl No. | Questions | Answers | Obejective | Constraints | Functions
 </body>
 
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
