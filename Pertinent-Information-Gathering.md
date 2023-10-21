@@ -443,7 +443,8 @@ Sl no. | Objectives |  
 5 | The ball launcher should be User friendly. |  
 
 
-Problem definition 1.3: Design a ball launcher that launches ping pong balls at moderate speed that is portable with wheels and runs on electric supply thats efficient to use and user friendly.
+## Problem definition 1.3: 
+Design a ball launcher that launches ping pong balls at moderate speed that is portable with wheels and runs on electric supply thats efficient to use and user friendly.
 
 </body>
 
@@ -568,7 +569,8 @@ Sl no. | Constraints |  
 4 | The launcher should be able to   launch the ball upto 2 meters.
 5 | The dimension of the launcher   should  be 2x2ft
 
-Problem definition 1.4:Design a ball launcher that  is priced between 1000-2000,launches upto four balls till a distance of 2 meters and has a fibre body with dimensions 2x2ft.
+## Problem definition 1.4: 
+Design a ball launcher that  is priced between 1000-2000,launches upto four balls till a distance of 2 meters and has a fibre body with dimensions 2x2ft.
 
 
 </body>
@@ -576,4 +578,5 @@ Problem definition 1.4:Design a ball launcher that  is priced between 1000-2000,
 </html>
 
 
-PROBLEM DEFINITION: 
+## PROBLEM DEFINITION: 
+Design a ball launcher machine that launches ping pong balls at moderate speed that is portable with wheels and runs on electric supply that is efficient to use and is user friendly. it should be priced between 1000-2000, launches upto four balls upto a distance of 2 meters and that is made up of a fibre body with dimensions 2x2ft. 
