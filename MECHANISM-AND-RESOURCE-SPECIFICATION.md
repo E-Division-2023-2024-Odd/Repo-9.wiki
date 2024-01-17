@@ -15,9 +15,9 @@ s + l <= p + q
 ### DEGREES OF FREEDOM
 
 DEGREES OF FREEDOM = 3(L-1) – 2j – h
-                   = 3(3-1) – 2(2) – 0
-                   =3(2)-2(2)= 6-4 = 2
-DEGREES OF FREEDOM =2                  
+                   = 3(3-1) – 2(2) – 1
+                   =3(2)-2(2)-1= 6-5 = 1
+DEGREES OF FREEDOM =1                  
 
 
 
